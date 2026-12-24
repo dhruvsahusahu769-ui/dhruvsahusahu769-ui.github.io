@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.dhruv.rainradar",
+        "sha256_cert_fingerprints": ["91:46:37:57:E2:D9:2C:40:2C:C0:9E:21:F9:9C:D2:1E:B1:88:D0:49:A1:86:2D:E3:2C:6F:08:16:4E:F4:86:5E"]
+      }
+    }]
