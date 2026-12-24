@@ -9,7 +9,7 @@ window.BR_FIREBASE={
 
 // Visitor counter (optional). Sign up free at goatcounter.com, then put your site code here, e.g. "myrainradar".
 // Leave it empty to switch counting off.
-window.BR_STATS={goatcounter:""};
+window.BR_STATS={goatcounter:"myrainradar"};
 
 // Contact and Discuss section. Fill what you want to show, leave the rest empty.
 // whatsapp: number with country code (digits only is fine). telegram / instagram: username without @.
